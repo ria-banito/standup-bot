@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8070:8070"
+    environment:
+      LLM_API_KEY: sk-19Giq9RHThnH1PsVHaoFGCkFBvlFKqoMB1F3Zweexx8LooXV
+      LLM_BASE_URL: https://dstskbrqa7d38.cloudfront.net/standup/v1
+      LLM_MODEL: gpt-4o-mini
